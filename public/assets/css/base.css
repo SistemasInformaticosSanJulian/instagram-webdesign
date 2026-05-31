@@ -1,0 +1,64 @@
+:root {
+  /* ==========================================================================
+     COLORES DE MARCA E INTERFAZ (Instagram Light Mode)
+     ========================================================================== */
+  /* El famoso gradiente de Instagram (para Stories o estados activos) */
+  --ig-gradient-brand: linear-gradient(45deg, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  
+  /* Colores Sólidos de Marca */
+  --ig-blue: #0095F6;          /* Azul de botones de acción primaria y links */
+  --ig-blue-hover: #1877F2;    /* Azul para estados hover */
+  --ig-red: #ED4956;           /* Corazón de "Me gusta" y notificaciones */
+  --ig-link: #00376B;          /* Azul oscuro para hashtags y menciones */
+
+  /* Fondos y Superficies */
+  --ig-bg-main: #FAFAFA;       /* Fondo gris extra claro de la app */
+  --ig-bg-card: #FFFFFF;       /* Fondo blanco puro para posts, stories y nav */
+  --ig-bg-hover: #FAFAFA;      /* Hover sutil sobre elementos blancos */
+  
+  /* Bordes y Separadores */
+  --ig-border: #DBDBDB;        /* El clásico borde fino de las fotos y líneas */
+  --ig-border-soft: #EFEFEF;   /* Separador aún más tenue */
+
+  /* Tipografía */
+  --ig-text-primary: #262626;   /* Texto principal casi negro (nombres, descripciones) */
+  --ig-text-secondary: #737373; /* Texto secundario gris (fechas, contador de likes) */
+  --ig-text-muted: #8E8E8E;     /* Textos muy secundarios o placeholders */
+  --ig-text-white: #FFFFFF;     /* Texto sobre botones azules */
+
+
+  /* ==========================================================================
+     ESCALA DE ESPACIADO DE INTERFAZ (Compacta y limpia)
+     ========================================================================== */
+  --ig-space-xs: 4px;
+  --ig-space-sm: 8px;
+  --ig-space-md: 12px;
+  --ig-space-lg: 14px;         /* Espaciado muy común en el layout de Instagram */
+  --ig-space-xl: 16px;
+  --ig-space-xxl: 24px;
+  --ig-space-3xl: 32px;
+
+
+  /* ==========================================================================
+     VARIABLES SEMÁNTICAS (Buenas prácticas para componentes)
+     ========================================================================== */
+  /* Padding */
+  --ig-padding-post-header: var(--ig-space-md) var(--ig-space-lg); /* Cabecera del post */
+  --ig-padding-post-content: var(--ig-space-lg);                  /* Zona de comentarios/likes */
+  --ig-padding-btn: var(--ig-space-sm) var(--ig-space-xl);        /* Botón de perfil */
+  --ig-padding-story-avatar: 2px;                                 /* Espacio entre el borde gradiente y la foto */
+
+  /* Margin */
+  --ig-margin-post: var(--ig-space-xxl);                          /* Separación vertical entre publicaciones */
+
+  /* Gap */
+  --ig-gap-grid: 3px;          /* El mini espacio del feed de fotos de perfil (3 columnas) */
+  --ig-gap-stories: var(--ig-space-md); /* Distancia horizontal entre burbujas de Stories */
+  --ig-gap-actions: var(--ig-space-xl); /* Espacio entre iconos (Corazón, Comentario, Compartir) */
+}
+
+html {
+  box-sizing: border-box;
+  font-family: 'Instagram Sans';
+  font-weight: 400;
+}

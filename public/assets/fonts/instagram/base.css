@@ -1,0 +1,43 @@
+/* --- Instagram Sans (Familia Principal) --- */
+
+/* Light (300) */
+@font-face {
+    font-family: 'Instagram Sans';
+    src: url('Instagram Sans Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* Regular / Normal (400) */
+@font-face {
+    font-family: 'Instagram Sans';
+    src: url('Instagram Sans.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Medium (500) */
+@font-face {
+    font-family: 'Instagram Sans';
+    src: url('Instagram Sans Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* Bold (700) */
+@font-face {
+    font-family: 'Instagram Sans';
+    src: url('Instagram Sans Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+/* --- Instagram Sans Headline (Para Títulos Grandes) --- */
+@font-face {
+    font-family: 'Instagram Sans Headline';
+    /* Nota: Al ser .otf se utiliza format('opentype') */
+    src: url('Instagram Sans Headline.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
